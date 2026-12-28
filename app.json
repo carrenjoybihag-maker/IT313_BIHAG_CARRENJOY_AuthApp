@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "IT313 Ontario Francismie AuthApp",
+    "slug": "it313-ontario-francismie-authapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f7f7fb"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.it313.ontariofrancismie.authapp"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
